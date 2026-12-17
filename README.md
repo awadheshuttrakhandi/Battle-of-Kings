@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:120d1d,50:2f6f9a,100:c99738&height=230&section=header&text=The%20Farmer%20%E2%80%94%20Rise%20of%20the%20Lowest%20Rank&fontSize=36&fontColor=f4d58a&fontAlignY=38&desc=Open-World%203D%20Anime%20Action%20RPG%20in%20Three.js%20%E2%80%A2%20Single-File%20HTML5&descAlignY=58&descSize=16" alt="Rise of the Lowest Rank Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:120d1d,50:2f6f9a,100:c99738&height=230&section=header&text=The%20Farmer%20%E2%80%94%20Rise%20of%20the%20Lowest%20Rank&fontSize=36&fontColor=f4d58a&fontAlignY=38&desc=Open-World%203D%20Anime%20Action%20RPG%20in%20Three.js%20%E2%80%A2%20Single-File%20HTML5&descAlignY=58&descSize=16" alt="Battle of Kings" />
 </p>
 
 <p align="center">
