@@ -1,7 +1,8 @@
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:120d1d,50:2f6f9a,100:c99738&height=230&section=header&text=Battle%20of%20Kings&fontSize=36&fontColor=f4d58a&fontAlignY=38&desc=Open-World%203D%20Anime%20Action%20RPG%20in%20Three.js%20%E2%80%A2%20Single-File%20HTML5&descAlignY=58&descSize=16" alt="Battle of Kings" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:08090d,25:171b25,55:542323,80:9b4525,100:d49b42&height=270&section=header&text=Battle%20of%20Kings&fontSize=48&fontColor=ffd98a&fontAlignY=32&desc=⚔️&descAlignY=57&descSize=55&animation=fadeIn" width="100%" alt="Battle of Kings Golden Sword Banner"/>
 </p>
+
 
 
 <p align="center">
